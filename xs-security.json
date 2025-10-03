@@ -1,0 +1,29 @@
+{
+  "xsappname": "sapbtphelloworld2ui5",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of called application",
+  "scopes": [
+    {
+    "name": "$XSAPPNAME.Display",
+    "description": "Display the app as Platform or Business User"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "HelloWorld2DisplayRole",
+      "description": "Hello World 2 Display Role Template",
+      "scope-references": [
+          "$XSAPPNAME.Display"
+      ]
+    }
+  ],
+  "role-collections": [
+    {
+      "name": "HelloWorld2DisplayRoleCollection",
+      "description": "Hello World 2 Display Role Collection",
+      "role-template-references": [
+        "$XSAPPNAME.HelloWorld2DisplayRole"
+      ]
+    }
+  ]
+}
